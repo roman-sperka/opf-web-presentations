@@ -1,6 +1,6 @@
 # MD check: prehľad Markdown súborov OPF
 
-**Dátum inventúry:** 10. 11. 2026  
+**Dátum inventúry:** 8. 12. 2026  
 **Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 7 súborov `.md`.
 
 ## Vyvolanie
