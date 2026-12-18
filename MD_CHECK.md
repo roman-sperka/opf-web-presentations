@@ -1,7 +1,7 @@
 # MD check: prehľad Markdown súborov OPF
 
-**Dátum inventúry:** 8. 12. 2026  
-**Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 7 súborov `.md`.
+**Dátum inventúry:** 18. 12. 2026  
+**Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 9 súborov `.md`.
 
 ## Vyvolanie
 
@@ -15,15 +15,25 @@ Markdown súbor nie je globálne zaregistrovaný príkaz ChatGPT. Mimo tohto pro
 | --- | --- | --- | --- |
 | [MD_CHECK.md](https://github.com/roman-sperka/opf-web-presentations/blob/main/MD_CHECK.md) | `opf-web-presentations` | Tento index Markdown súborov v dostupných repozitároch OPF. | **„MD check“** — znova prejsť súbory a aktualizovať index. |
 | [OPF document style](https://github.com/roman-sperka/opf-web-presentations/blob/main/docs/opf-green-document/OPF_document_style.md) | `opf-web-presentations` | Prenosné pravidlá vzhľadu dokumentov OPF s voľbou českého alebo anglického loga, farbami, písmom, nadpismi a tabuľkami. | **„Použi OPF document style“** — prilož odkaz na súbor. |
+| [OPF dashboard style](https://github.com/roman-sperka/opf-web-presentations/blob/main/docs/opf-dashboard-style/OPF_dashboard_style.md) | `opf-web-presentations` | Prenosné pravidlá a čistá HTML šablóna webových dashboardov OPF: logo, bodkované pozadie, farby, skupinové filtre a detaily osôb. | **„Použi OPF dashboard style“**; v Codexe aj **`$opf-dashboard-style`**. Mimo prostredia s nainštalovaným štýlom prilož odkaz. |
 | [GITHUB_NETLIFY_CHECK.md](https://github.com/roman-sperka/opf-web-presentations/blob/main/GITHUB_NETLIFY_CHECK.md) | `opf-web-presentations` | Prehľad dvoch publikovaných webov OPF, ich obsahu, GitHub repozitárov a nasadení na Netlify. | **„Aktualizuj GitHub–Netlify check“** — preveriť zdroje, živé weby a nasadenia bez používateľovho Chrome. |
 | [README.md](https://github.com/roman-sperka/opf-web-presentations/blob/main/README.md) | `opf-web-presentations` | Hlavný priestor pre webové prezentácie OPF; zatiaľ obsahuje úvodnú testovaciu stránku a odkaz na publikovaný web. | **„Ukáž README hlavného webu OPF“** |
 | [README.md](https://github.com/roman-sperka/opf-web-test/blob/main/README.md) | `opf-web-test` | Testovacie prostredie pre interaktívne aplikácie OPF a automatické publikovanie; aktuálny web má JavaScriptové počítadlo. | **„Ukáž README testovacieho webu OPF“** |
 | [README.md](https://github.com/roman-sperka/opf-strategy-dashboard/blob/main/README.md) | `opf-strategy-dashboard` (súkromný) | Strategické ciele, KPI, realizácia SZ OPF 2026+ a manažérske dashboardy. | **„Ukáž README strategického dashboardu OPF“** |
 | [README.md](https://github.com/roman-sperka/opf-teaching-apps/blob/main/README.md) | `opf-teaching-apps` | Výučbové simulátory, interaktívne prípadové štúdie a aplikácie pre študentov. | **„Ukáž README výučbových aplikácií OPF“** |
+| [Vědecká rada OPF 2027-31 — README.md](https://github.com/roman-sperka/opf-strategy-dashboard/blob/main/projects/opf-vr-dashboard/README.md) | `opf-strategy-dashboard` (súkromný) | Dokumentácia publikovanej súkromnej aplikácie, ovládania, automatického ukladania a zdrojových súborov. | **„Ukáž projekt Vědecká rada OPF 2027-31“** |
 
 ## Zmeny od predchádzajúcej inventúry
 
-- Bez zmien v zozname súborov `.md` a v obsahu ostatných šiestich súborov. Aktualizovaný bol iba výsledok kontroly v tomto prehľade.
+- Pridaný `docs/opf-dashboard-style/OPF_dashboard_style.md` a súvisiaca čistá HTML šablóna.
+- Doplnená evidencia súkromného projektu `projects/opf-vr-dashboard/README.md`, ktorý v predchádzajúcej inventúre chýbal.
+- Aktualizovaná dokumentácia projektu Vědecká rada OPF 2027-31 a hlavný README súkromného repozitára.
+- Aktualizovaný tento MD check a hlavný README prezentačného repozitára s odkazmi na oba OPF štýly.
+
+## Znovupoužiteľné štýly
+
+- **OPF document style**: pravidlá pre dokumenty OPF, odkaz v tabuľke.
+- **OPF dashboard style**: pravidlá pre webové dashboardy a [HTML šablóna](https://github.com/roman-sperka/opf-web-presentations/blob/main/docs/opf-dashboard-style/dashboard.html). Osobný skill `opf-dashboard-style` je nainštalovaný v Codexe na tomto počítači. V inom prostredí použi odkaz na Markdown alebo nainštaluj skill; samotný súbor nezaručuje automatické vyvolanie v každom chate.
 
 ## Ako má vyzerať výsledok v chate
 
@@ -40,6 +50,7 @@ Výsledok musí byť samostatne zrozumiteľný priamo na obrazovke. Po kontrole 
 2. V každom prejdi úplný strom predvolenej vetvy vrátane podpriečinkov a nájdi súbory `.md` bez ohľadu na veľkosť písmen.
 3. Otvor nové alebo zmenené súbory a over ich účel podľa obsahu.
 4. Porovnaj výsledok s predchádzajúcou inventúrou, aktualizuj tabuľku, rozsah a dátum v tomto súbore.
-5. V odpovedi zobraz celý aktuálny prehľad podľa časti „Ako má vyzerať výsledok v chate“.
+5. Dokumentačné aktualizácie v repozitári napojenom na Netlify ukladaj s `[skip netlify]`, aby samotný MD check nespotreboval kredity za publikovanie webu.
+6. V odpovedi zobraz celý aktuálny prehľad podľa časti „Ako má vyzerať výsledok v chate“.
 
 Ak niektorý repozitár nie je prístupný, jasne označ kontrolu ako neúplnú. Ak sa repozitár premenuje, oprav aj jeho odkazy.
