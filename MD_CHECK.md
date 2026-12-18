@@ -1,7 +1,7 @@
 # MD check: prehľad Markdown súborov OPF
 
 **Dátum inventúry:** 18. 12. 2026  
-**Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 9 súborov `.md`.
+**Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 10 súborov `.md`.
 
 ## Vyvolanie
 
@@ -22,13 +22,13 @@ Markdown súbor nie je globálne zaregistrovaný príkaz ChatGPT. Mimo tohto pro
 | [README.md](https://github.com/roman-sperka/opf-strategy-dashboard/blob/main/README.md) | `opf-strategy-dashboard` (súkromný) | Strategické ciele, KPI, realizácia SZ OPF 2026+ a manažérske dashboardy. | **„Ukáž README strategického dashboardu OPF“** |
 | [README.md](https://github.com/roman-sperka/opf-teaching-apps/blob/main/README.md) | `opf-teaching-apps` | Výučbové simulátory, interaktívne prípadové štúdie a aplikácie pre študentov. | **„Ukáž README výučbových aplikácií OPF“** |
 | [Vědecká rada OPF 2027-31 — README.md](https://github.com/roman-sperka/opf-strategy-dashboard/blob/main/projects/opf-vr-dashboard/README.md) | `opf-strategy-dashboard` (súkromný) | Dokumentácia publikovanej súkromnej aplikácie, ovládania, automatického ukladania a zdrojových súborov. | **„Ukáž projekt Vědecká rada OPF 2027-31“** |
+| [CLOUD_CHAT_HANDOFF.md](https://github.com/roman-sperka/opf-strategy-dashboard/blob/main/CLOUD_CHAT_HANDOFF.md) | `opf-strategy-dashboard` (súkromný) | Úplný pracovný kontext pre nový cloudový chat: projekty, odkazy, prístupy, štýly, pravidlá a stav práce. | **„Načítaj CLOUD_CHAT_HANDOFF.md a nadviaž na správu webových projektov OPF“** |
 
 ## Zmeny od predchádzajúcej inventúry
 
-- Pridaný `docs/opf-dashboard-style/OPF_dashboard_style.md` a súvisiaca čistá HTML šablóna.
-- Doplnená evidencia súkromného projektu `projects/opf-vr-dashboard/README.md`, ktorý v predchádzajúcej inventúre chýbal.
-- Aktualizovaná dokumentácia projektu Vědecká rada OPF 2027-31 a hlavný README súkromného repozitára.
-- Aktualizovaný tento MD check a hlavný README prezentačného repozitára s odkazmi na oba OPF štýly.
+- Pridaný `CLOUD_CHAT_HANDOFF.md` v súkromnom repozitári `opf-strategy-dashboard` pre pokračovanie v novom cloudovom chate.
+- Doplnený vstupný odkaz v hlavnom README súkromného repozitára.
+- Inventúra: 4 repozitáre, 10 Markdown súborov; ostatné súbory ostali dostupné.
 
 ## Znovupoužiteľné štýly
 
