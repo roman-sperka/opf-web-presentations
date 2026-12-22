@@ -1,6 +1,6 @@
 # MD check: prehľad Markdown súborov OPF
 
-**Dátum inventúry:** 18. 12. 2026  
+**Dátum inventúry:** 22. 12. 2026  
 **Rozsah:** všetky aktuálne dostupné repozitáre účtu `roman-sperka` s názvom začínajúcim na `opf-`. Pri tejto kontrole: 4 repozitáre a 10 súborov `.md`.
 
 ## Vyvolanie
@@ -26,9 +26,11 @@ Markdown súbor nie je globálne zaregistrovaný príkaz ChatGPT. Mimo tohto pro
 
 ## Zmeny od predchádzajúcej inventúry
 
-- Pridaný `CLOUD_CHAT_HANDOFF.md` v súkromnom repozitári `opf-strategy-dashboard` pre pokračovanie v novom cloudovom chate.
-- Doplnený vstupný odkaz v hlavnom README súkromného repozitára.
-- Inventúra: 4 repozitáre, 10 Markdown súborov; ostatné súbory ostali dostupné.
+- Oproti indexu z 18. 12. 2026: bez zmien v zozname; 4 repozitáre a 10 Markdown súborov.
+- Dňa 22. 12. 2026 boli rekurzívne skontrolované úplné stromy predvolených vetiev a načítaný obsah všetkých 10 súborov.
+- Predchádzajúci index neobsahuje kontrolné súčty, preto úplnú históriu obsahových zmien nemožno určiť len porovnaním indexov.
+- OPF document style aktuálne obsahuje automatické uvádzanie overeného modelu a mena varianty, ak sú dostupné.
+- Táto inventúra neoveruje živé dáta ani aktuálne nasadenia Sites/Netlify. CLOUD_CHAT_HANDOFF.md obsahuje stav z 18. 12. 2026; GITHUB_NETLIFY_CHECK.md stav z 28. 10. 2026.
 
 ## Znovupoužiteľné štýly
 
